@@ -280,11 +280,10 @@ If you collect samples multiple times for the same person under different IDs, b
 
 ## 👤 Author
 
-**Pushpender Singh Rathore**
+**Tarun**
 
 - 🎓 B.Tech CSE Student
 - 💻 Python Developer
-- 🔐 Cybersecurity Enthusiast
 
 ---
 
